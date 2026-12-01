@@ -1,0 +1,34 @@
+# Python and local configuration
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Windows build products
+/发布/
+/build/
+/dist/
+*.spec
+*.exe
+*.dll
+
+# Local whitebox projects, customer media and rendered outputs
+/样片验证/
+*.whitebox.json
+*.blend
+*.blend[0-9]*
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+
+# Downloaded model weights
+*.task
+*.onnx
